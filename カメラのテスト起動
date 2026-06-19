@@ -1,0 +1,4 @@
+CAM0
+nvgstcapture-1.0 --sensor-id=0
+CAM1
+nvgstcapture-1.0 --sensor-id=1
